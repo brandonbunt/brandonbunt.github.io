@@ -1,7 +1,10 @@
 {
-  "date": "Monday, December 07, 2026",
-  "rokuyo": "Tomobiki",
-  "image": "microseason_images/current_microseason.jpg",
-  "dithered_image": "microseason_images/current_microseason_dithered.jpg",
-  "generated_at": "2026-12-07T08:00:12.546646+00:00"
+  "date": "Thursday, December 31, 2026",
+  "rokuyo": "Sakimake",
+  "season": 65,
+  "season_name": "麋角解",
+  "season_english": "Elk shed their antlers",
+  "image": null,
+  "dithered_image": null,
+  "generated_at": "2027-01-01T01:06:23.700180+00:00"
 }

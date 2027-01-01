@@ -30,15 +30,19 @@ else:
         data = json.load(f)
 
     # 2. Check normal image
-    normal_path = os.path.join(SITE_DIR, data["image"])
-    if os.path.exists(normal_path):
+    normal_path = os.path.join(SITE_DIR, data["image"] or "")
+    if data["image"] is None:
+        print("ℹ️ No normal image for this season")
+    elif os.path.exists(normal_path):
         print(f"✅ Normal image found: {normal_path}")
     else:
         print(f"❌ Normal image NOT found: {normal_path}")
 
     # 3. Check dithered image
-    dithered_path = os.path.join(SITE_DIR, data["dithered_image"])
-    if os.path.exists(dithered_path):
+    dithered_path = os.path.join(SITE_DIR, data["dithered_image"] or "")
+    if data["dithered_image"] is None:
+        print("ℹ️ No dithered image for this season")
+    elif os.path.exists(dithered_path):
         print(f"✅ Dithered image found: {dithered_path}")
     else:
         print(f"❌ Dithered image NOT found: {dithered_path}")

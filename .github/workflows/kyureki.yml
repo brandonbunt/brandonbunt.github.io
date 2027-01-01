@@ -2,8 +2,9 @@ name: Update Kyureki
 
 on:
   schedule:
-    # Runs every day at 00:15 UTC
-    - cron: "15 0 * * *"
+    # Just after midnight Mountain Time. GitHub often starts scheduled runs
+    # hours late or skips them, so try again; reruns on the same day do nothing.
+    - cron: "15 7,10,13 * * *"
   workflow_dispatch:
 
 permissions:
@@ -29,7 +30,7 @@ jobs:
 
       - name: Run Kyureki generator
         run: |
-          python projects/kyureki_scripts/gen_kyureki_v1.3.py
+          python projects/kyureki_scripts/gen_kyureki_v1.4.py
 
       - name: Commit and push changes
         run: |
